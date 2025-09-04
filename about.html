@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover courses from a mid-size ed-tech company. Responsive, accessible, and themeable—built with pure HTML + CSS.">
+<title>EdTech Courses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- System font stack for performance; uncomment Google Fonts if desired -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"> -->
+<link rel="stylesheet" href="assets/styles.css">
+
+</head>
+<body>
+<header class="site-header" role="banner">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="EdTech Home">
+      <span aria-hidden="true" class="brand-logo">🎓</span>
+      <span class="brand-name">EdTech</span>
+    </a>
+    <nav class="site-nav" role="navigation" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Theme toggles: CSS-only using :has() as progressive enhancement -->
+    <form class="theme-switcher" aria-label="Theme">
+      <label class="switch">
+        <input type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
+        <span class="slider" aria-hidden="true"></span>
+        <span class="switch-text" data-light="Light" data-dark="Dark"></span>
+      </label>
+      <label class="hc">
+        <input type="checkbox" id="contrast-toggle" aria-label="Toggle high contrast">
+        <span>HC</span>
+      </label>
+    </form>
+  </div>
+</header>
+
+<main id="content" class="site-main wrap" role="main">
+  <header class="page-header">
+    <h1>About EdTech</h1>
+    <p>We help learners build real skills with pragmatic, accessible education.</p>
+  </header>
+
+  <section class="two-col">
+    <div>
+      <h2>Our approach</h2>
+      <p>We blend expert-led instruction with portfolio-building projects. Our courses emphasize accessibility, performance, and maintainable design systems.</p>
+      <ul class="checklist">
+        <li>Industry practitioners</li>
+        <li>Career-focused outcomes</li>
+        <li>Inclusive learning</li>
+      </ul>
+    </div>
+    <div class="media tall" role="img" aria-label="Students learning collaboratively"></div>
+  </section>
+
+  <section>
+    <h2>Values</h2>
+    <div class="card-grid">
+      <article class="card mini"><h3>Accessibility</h3><p>Inclusive by default.</p></article>
+      <article class="card mini"><h3>Quality</h3><p>Craft with care.</p></article>
+      <article class="card mini"><h3>Integrity</h3><p>Do the right thing.</p></article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="wrap footer-grid">
+    <section>
+      <h2 class="visually-hidden">Company</h2>
+      <p><strong>EdTech</strong> — Learn, level up, and land your next role.</p>
+      <p><small>&copy; <span id="year">2025</span> EdTech Co. All rights reserved.</small></p>
+    </section>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul>
+    </nav>
+    <form class="newsletter" aria-label="Newsletter">
+      <label for="nl-email">Get updates</label>
+      <div class="row">
+        <input id="nl-email" type="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="hint">No spam. Unsubscribe any time.</p>
+    </form>
+  </div>
+</footer>
+
+</body>
+</html>
